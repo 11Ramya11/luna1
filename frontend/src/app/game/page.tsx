@@ -185,7 +185,7 @@ export default function Game() {
         correct: 2
       },
       {
-        question: "What does 'mvn clean' do?",
+        question: "What does &apos;mvn clean&apos; do?",
         options: ["Formats code", "Removes target directory", "Updates dependencies", "Runs tests"],
         correct: 1
       }
@@ -245,7 +245,7 @@ export default function Game() {
           <div className="text-6xl mb-6">🎉</div>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Congratulations!</h2>
           <p className="text-lg text-gray-600 mb-6">
-            You've completed the {categories.find(c => c.id === selectedCategory)?.title} quiz!
+            You&apos;ve completed the {categories.find(c => c.id === selectedCategory)?.title} quiz!
           </p>
           <div className="mb-6">
             <div className="text-2xl font-bold text-green-600">
