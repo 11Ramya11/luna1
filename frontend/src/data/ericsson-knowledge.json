@@ -1,0 +1,39 @@
+{
+  "teams": {
+    "CHA": {
+      "fullName": "Charging",
+      "modules": [
+        "Charging Gateway",
+        "Rating Engine", 
+        "Balance Management",
+        "Policy Control",
+        "Billing Interface"
+      ],
+      "technologies": ["Java", "Spring Boot", "Oracle DB", "Kafka"],
+      "keyProcesses": [
+        "Real-time charging",
+        "Prepaid/Postpaid billing",
+        "Policy enforcement"
+      ]
+    },
+    "CPI": {
+      "fullName": "Customer Product Integration",
+      "modules": [
+        "Integration Gateway",
+        "Customer API",
+        "Product Catalog",
+        "Order Management"
+      ],
+      "technologies": ["Java", "REST APIs", "Microservices"],
+      "keyProcesses": [
+        "Customer onboarding",
+        "Product configuration",
+        "Integration testing"
+      ]
+    }
+  },
+  "commonQuestions": {
+    "What are the important modules in CHA?": "CHA (Charging) has 5 key modules: Charging Gateway (handles real-time charging requests), Rating Engine (calculates charges), Balance Management (manages account balances), Policy Control (enforces business rules), and Billing Interface (connects to billing systems).",
+    "How does CPI integration work?": "CPI manages customer product integration through Integration Gateway, Customer API for external access, Product Catalog for service definitions, and Order Management for provisioning workflows."
+  }
+}
